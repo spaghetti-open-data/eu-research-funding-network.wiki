@@ -4,5 +4,5 @@ In what follows, we call "intermediated" an organisation that (a) is part of the
 
 |    | intermediated | intermediaries | max intermediated |
 |----|---------------|----------------|-------------------|
-|FP7 | 1,472 | 697 | 32 (Fraunhofer Gesellschaft)|
-|H2020| 450 | 235 | 48 (Fraunhofer Gesellschaft)|
+|FP7 | 1,472 (16.8%) | 697 (7.9%) | 32 (Fraunhofer Gesellschaft)|
+|H2020| 450 (21.7%) | 235 (11.3%) | 48 (Fraunhofer Gesellschaft)|
