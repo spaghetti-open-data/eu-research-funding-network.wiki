@@ -2,9 +2,9 @@ Partnerships in both FP7 and H2020 have a dual structure. They display a large g
 
 The main feature of the giant component itself is, in both networks, a relatively numerous k-core of highly connected organisations that we call the Death Star. In the decomposition of the giant component into k-cores, the Death Star corresponds to the maximum value of k found by the algorithm. 
 
-## H2020 network structure
+** H2020 network structure
 
-As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants.
+As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants. 1246 of the latter had no partnership at all: they were sole recipients of FP7 grants. We imagine this might be through SME Instrument and possibly other programmes that, like it, support individual legal entities rather than consortia.
 
 | network type | what being connected means | orgs | edges | 
 |--------------|----------------------------|------|--------|
@@ -13,3 +13,6 @@ As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants
 |stable partnerships | one edge = co-participation in TWO OR MORE projects |11,080 |16,289|
 |giant component |one edge = co-participation in TWO OR MORE projects | 2,069 | 15,780 |
 | Death Star (k = 132) | one edge = co-participation in TWO OR MORE projects | 77 | 2716 |
+
+In the stable partn
+As of mid-April 2009, FP7
