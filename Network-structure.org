@@ -4,7 +4,7 @@ The main feature of the giant component itself is, in both networks, a relativel
 
 ** H2020 network structure
 
-As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants. 1246 of the latter had no partnership at all: they were sole recipients of H2020 grants. We imagine this might be through SME Instrument and possibly other programmes that, like it, support individual legal entities rather than consortia. A further 8,802
+As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants. 1246 of the latter had no partnership at all: they were sole recipients of H2020 grants. We imagine this might be through [[https://ec.europa.eu/programmes/horizon2020/en/h2020-section/sme-instrument][SME Instrument]] and possibly other programmes that, like it, support individual legal entities rather than consortia. A further 8,802
 
 | network type | what being connected means | orgs | edges | 
 |--------------|----------------------------|------|--------|
@@ -18,7 +18,7 @@ As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants
 
 ** FP7 network structure
 
-As of mid-April 2009, FP7 consisted of 25,459 projects with 31,086 participants. 1246 of the latter had no partnership at all: they were sole recipients of FP7 grants. We imagine this might be through programmes that, supported individual legal entities rather than consortia. A further 8,802
+As of mid-April 2009, FP7 consisted of 25,459 projects with 31,086 participants. 473 of the latter had no partnership at all: they were sole recipients of FP7 grants. We imagine this might be through programmes that, supported individual legal entities rather than consortia. A further 21,681 had no stable partners: all their partnership that far had been one-offs. 
 
 | network type | what being connected means | orgs | edges | 
 |--------------|----------------------------|------|--------|
