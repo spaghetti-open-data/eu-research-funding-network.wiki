@@ -4,7 +4,7 @@ The main feature of the giant component itself is, in both networks, a relativel
 
 ** H2020 network structure
 
-As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants. 1246 of the latter had no partnership at all: they were sole recipients of FP7 grants. We imagine this might be through SME Instrument and possibly other programmes that, like it, support individual legal entities rather than consortia.
+As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants. 1246 of the latter had no partnership at all: they were sole recipients of H2020 grants. We imagine this might be through SME Instrument and possibly other programmes that, like it, support individual legal entities rather than consortia. A further 8,802
 
 | network type | what being connected means | orgs | edges | 
 |--------------|----------------------------|------|--------|
@@ -14,5 +14,18 @@ As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants
 |giant component |one edge = co-participation in TWO OR MORE projects | 2,069 | 15,780 |
 | Death Star (k = 132) | one edge = co-participation in TWO OR MORE projects | 77 | 2716 |
 
-In the stable partn
-As of mid-April 2009, FP7
+8,802 organisations have no stable partnership. Precisely, they have no other organisation they have partnered with more than once. 
+
+** FP7 network structure
+
+As of mid-April 2009, FP7 consisted of 25,459 projects with 31,086 participants. 1246 of the latter had no partnership at all: they were sole recipients of FP7 grants. We imagine this might be through programmes that, supported individual legal entities rather than consortia. A further 8,802
+
+| network type | what being connected means | orgs | edges | 
+|--------------|----------------------------|------|--------|
+|partnership network | one edge = co-participation in ONE project | 31,086 | 881,546|
+|stacked partnerships | one edge = co participation in ONE OR MORE projects | 31,086 | 670,266 |
+|stable partnerships | one edge = co-participation in TWO OR MORE projects |31,086 |97,894|
+|giant component |one edge = co-participation in TWO OR MORE projects | 8,738 | 96,307 |
+| Death Star (k = 132) | one edge = co-participation in TWO OR MORE projects | 77 | 2716 |
+
+8,802 organisations have no stable partnership. Precisely, they have no other organisation they have partnered with more than once. 
