@@ -10,6 +10,6 @@ As of mid-April 2016, H2020 consisted of 7,574 projects with 12,326 participants
 |--------------|----------------------------|------|--------|
 |partnership network | one edge = co-participation in ONE project | 12,326 | 196,436|
 |stacked partnerships | one edge = co participation in ONE OR MORE projects | 12,326 | 170,120 |
-|stable partnerships | one edge = co-participation in TWO OR MORE projects | 2,069 | 15,780 |
+|stable partnerships | one edge = co-participation in TWO OR MORE projects |11,080 |16,289|
+|giant component |one edge = co-participation in TWO OR MORE projects | 2,069 | 15,780 |
 | Death Star (k = 132) | one edge = co-participation in TWO OR MORE projects | 77 | 2716 |
-|giant component |one edge = co-participation in TWO OR MORE projects | 11,080 |
