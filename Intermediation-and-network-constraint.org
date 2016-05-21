@@ -7,7 +7,7 @@ In what follows, we call "intermediated" an organisation that (a) is part of the
 |FP7 | 1,472 (16.8%) | 697 (7.9%) | 32 (Fraunhofer Gesellschaft)|
 |H2020| 470 (21.7%) | 240 (11.3%) | 48 (Fraunhofer Gesellschaft)|
 
-** Intermediation and topology **
+** Intermediation and topology
 
 The picture below shows the nodes in the giant component of the H2020 graph color-coded by their role in with respect to network constraints. Bright green nodes are intermediated; red ones are intermediaries; dark green ones are unconstrained, neither intermediated nor themselves intermediaries.
  
