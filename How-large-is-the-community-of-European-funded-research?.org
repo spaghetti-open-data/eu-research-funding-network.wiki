@@ -14,7 +14,7 @@ The first phase of H2020 seems to be eliciting a higher rate of full participati
 |-|-|-|
 | All participants | 31,086 | 12,326|
 |"Wannabes"|?|?|
-"Lone riders"|473| 1,246|
+|"Lone riders"|473| 1,246|
 |"Islanders" | 73 | 361 |
 | "One-offers" |21,681 | 8,802 |
 | "Full participants" | 8,738 | 2,069| 
