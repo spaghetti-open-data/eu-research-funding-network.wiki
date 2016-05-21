@@ -1,0 +1,22 @@
+The stable partnership graph allows us to detect organisations potentially vulnerable to being intermediated. These are organisation that are part of the giant component of the EU funded research network, but through _only one_ stable partner. "Repeat business" with only one partner is what we would expect to see from organisations that are dependent on that one partner to win grants (though, of course, there are other possible interpretations for the same pattern). This line of inquiry is grounded in Burt's (2003) theory of network constraints. Constrained agents in social networks have limited options, because their access to the broader network has to go through a single agent. That agent might be tempted to exploit their position to extract rents from it.  
+
+In what follows, we call "intermediated" an organisation that (a) is part of the giant component of the stable partnership network of a framework programme; (b) is only connected to one other organisation in it. We call "intermediary" an organisation that is the only stable partner of at least one intermediated. Some intermediaries intermediate more than one organisation. In the table below, "max intermediated" is shorthand for the maximum number of organisations intermediated by a single intermediary.  
+
+|    | intermediated | intermediaries | max intermediated |
+|----|---------------|----------------|-------------------|
+|FP7 | 1,472 (16.8%) | 697 (7.9%) | 32 (Fraunhofer Gesellschaft)|
+|H2020| 470 (21.7%) | 240 (11.3%) | 48 (Fraunhofer Gesellschaft)|
+
+** Intermediation and topology **
+
+The picture below shows the nodes in the giant component of the H2020 graph color-coded by their role in with respect to network constraints. Bright green nodes are intermediated; red ones are intermediaries; dark green ones are unconstrained, neither intermediated nor themselves intermediaries.
+ 
+[[https://raw.githubusercontent.com/spaghetti-open-data/eu-research-funding-network/build-fp7-stable-graph/Pics/constraints_4images.jpeg]]
+
+Unsurprisingly, intermediated orgs are largely disconnected from each other. Both unconstrained orgs and (even more so) intermediaries are, however, quite densely connected. 
+
+| subgraph | nodes | edges |
+|---|---|---|
+| constrained | 470 | 23 |
+|unconstrained | 1,359 | 5,514 |
+|intermediaries | 240 | 2,599 |

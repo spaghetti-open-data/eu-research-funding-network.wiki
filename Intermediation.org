@@ -1,8 +1,0 @@
-The stable partnership graph allows us to detect organisations potentially vulnerable to being intermediated. These are organisation that are part of the giant component of the EU funded research network, but through _only one_ stable partner. "Repeat business" with only one partner is what we would expect to see from organisations that are dependent on that one partner to win grants (though, of course, there are other possible interpretations for the same pattern). 
-
-In what follows, we call "intermediated" an organisation that (a) is part of the giant component of the stable partnership network of a framework programme; (b) is only connected to one other organisation in it. We call "intermediary" an organisation that is the only stable partner of at least one intermediated. Some intermediaries intermediate more than one organisation. In the table below, "max intermediated" is shorthand for the maximum number of organisations intermediated by a single intermediary.  
-
-|    | intermediated | intermediaries | max intermediated |
-|----|---------------|----------------|-------------------|
-|FP7 | 1,472 (16.8%) | 697 (7.9%) | 32 (Fraunhofer Gesellschaft)|
-|H2020| 450 (21.7%) | 235 (11.3%) | 48 (Fraunhofer Gesellschaft)|
