@@ -19,6 +19,9 @@ Unsurprisingly, intermediated orgs are largely disconnected from each other. Bot
 
 | subgraph | nodes | edges |
 |---|---|---|
-| constrained | 470 | 23 |
-|unconstrained | 1,359 | 5,514 |
-|intermediaries | 240 | 2,599 |
+| H2020: constrained | 470 | 23 |
+|H2020: unconstrained | 1,359 | 5,514 |
+|H2020: intermediaries | 240 | 2,599 |
+|FP7: constrained | 1,535 | 3 |
+|FP7: unconstrained | 6,474 | 29,720|
+|FP7: intermediaries | 729 | 16,996|
