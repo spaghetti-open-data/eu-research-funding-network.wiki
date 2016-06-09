@@ -21,10 +21,10 @@ As of mid-April 2009, FP7 consisted of 25,459 projects with 31,086 participants.
 
 | network type | what being connected means | orgs | edges | 
 |--------------|----------------------------|------|--------|
-|partnership network | one edge = co-participation in ONE project | 31,085 | 881,546|
-|stacked partnerships | one edge = co participation in ONE OR MORE projects | 31,085 | 669,809 |
+|partnership network | one edge = co-participation in ONE project | 31,085 | 886,475|
+|stacked partnerships | one edge = co participation in ONE OR MORE projects | 31,085 | 671,917 |
 |stable partnerships | one edge = co-participation in TWO OR MORE projects |31,085 |97,820|
-|giant component |one edge = co-participation in TWO OR MORE projects | 8,738 | 96,307 |
+|giant component |one edge = co-participation in TWO OR MORE projects | 8,738 | 98,524 |
 | Death Star (k = 132) | one edge = co-participation in TWO OR MORE projects | 77 | 2716 |
 
 8,802 organisations have no stable partnership. Precisely, they have no other organisation they have partnered with more than once. 
