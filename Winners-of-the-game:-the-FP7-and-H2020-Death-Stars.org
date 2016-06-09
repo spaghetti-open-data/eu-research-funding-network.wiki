@@ -2,8 +2,9 @@ The FP7 and H2020 stable partnership graphs are very cohesive. Both display core
 
 There is a high continuity between the Death Stars of the two framework programmes. 21 organisations already in the FP7 Death Star are also in the H2020 one. The following tables summarises them. The number of partners indicates stable partners: Death Stars are found at the heart of the respective stable partnership graphs.
 
+|---|----|-----|---| --|---|
 | Name | Country | FP7 proj | FP7 partners | H2020 proj | H2020 partners |
-|---|----|-----|---| --|---|---|
+|---|----|-----|---| --|---|
 | FRAUNHOFER GESELLSCHAFT ZUR FOERDERUNG DER ANGEWANDTEN FORSCHUNG E V | DE| 1,177 | 1,931 | 284 | 471 |
 | CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE | FR | 1,613 | 1,597 | 350 | 457 |
 | CONSIGLIO NAZIONALE DELLE RICERCHE | IT | 710 | 1,246 | 141 | 352 |
@@ -17,6 +18,14 @@ There is a high continuity between the Death Stars of the two framework programm
 | THE UNIVERSITY OF MANCHESTER | UK | 379 | 698 | 88 | 181 |
 | VTT TECHNICAL RESEARCH CENTRE OF FINLAND | FI | 422 | 840 | 87 | 205 |
 | POLITECNICO DI MILANO | IT | 257 | 478 | 86 | 178 |
+| DANMARKS TEKNISKE UNIVERSITET | DK | 401 | 821 | 24 | 223 |
+| ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE | CH | 501 | 519 | 73 | 106 |
+| TECHNISCHE UNIVERSITAET MUENCHEN | DE | 247 | 420 | 72 | 139 |
+| KAROLINSKA INSTITUTET | SE | 314 | 484 | 69 |178 |
+| CHALMERS TEKNISKA HOEGSKOLA AB | SE | 264 | 607 | 59 | 132 |
+| RHEINISCH-WESTFAELISCHE TECHNISCHE HOCHSCHULE AACHEN | DE | 229  | 459 | 59 | 136 |
+
+
 | JRC JOINT RESEARCH CENTRE EUROPEAN COMMISSION | 291 | 664 |
 | UNIVERSITAET KARLSRUHE | 312 | 649 |
 | EIDGENOSSISCHE TECHNISCHE HOCHSCHULE ZURICH | 484 | 649 |
