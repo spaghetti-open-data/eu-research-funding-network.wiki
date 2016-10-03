@@ -13,7 +13,7 @@ In the table below, "max intermediated" is shorthand for the maximum number of o
 
 ** Intermediation and topology
 
-[[https://raw.githubusercontent.com/spaghetti-open-data/eu-research-funding-network/build-fp7-stable-graph/Pics/constraints_4images.jpeg][Here is a picture]] that shows the nodes in the giant component of the H2020 graph color-coded by their role in with respect to network constraints. Bright green nodes are intermediated; red ones are intermediaries; dark green ones are unconstrained, neither intermediated nor themselves intermediaries.
+[[https://github.com/spaghetti-open-data/eu-research-funding-network/blob/master/Pics/constraints_4images.jpeg][Here is a picture]] that shows the nodes in the giant component of the H2020 graph color-coded by their role in with respect to network constraints. Bright green nodes are intermediated; red ones are intermediaries; dark green ones are unconstrained, neither intermediated nor themselves intermediaries.
 
 Unsurprisingly, intermediated orgs are largely disconnected from each other. Both unconstrained orgs and (even more so) intermediaries are, however, quite densely connected. The intermediation structures of FP7 and H2020 appear to be similar. The organisation functioning as the single point of access for most intermediated is Fraunhofer Gesellschaft in both framework programmes. It intermediates 32 in FP7 and 48 in H2020. 
 
